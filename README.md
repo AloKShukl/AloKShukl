@@ -24,7 +24,7 @@
 
 - 💼 Java Developer with hands-on experience building **Full-Stack web applications**
 - 🏢 Worked as Java Developer Intern at **Wipro** and **Aiprus Software**
-- 🎓 Pursuing **MCA** (2024–2026) | **BCA** graduate (2019–2022)
+- 🎓 Master of Computer Applications — MCA Graduate 2026 | Bachelor of Computer Applications — BCA 2022 
 - 🚀 Built a complete **Tour & Travels booking platform** (Java, JSP, Servlets, MySQL)
 - ⚡ Wipro Certified Java Full Stack Developer (Talent Next Program, Galgotias University)
 - 📍 Based in Gurugram, India
