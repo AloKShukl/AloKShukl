@@ -16,6 +16,9 @@
   <a href="https://github.com/AloKShukl/AloKShukl/blob/main/Alok_Shukla_Java_Resume.pdf">
     <img src="https://img.shields.io/badge/📄%20View%20My%20Resume-FF6F00?style=for-the-badge&logoColor=white">
   </a>
+  <a href="http://ec2-54-166-55-127.compute-1.amazonaws.com:8086/">
+    <img src="https://img.shields.io/badge/🌐%20View%20My%20Portfolio-1E90FF?style=for-the-badge&logoColor=white">
+  </a>
 </p>
 
 ---
@@ -25,7 +28,7 @@
 - 💼 Java Developer with hands-on experience building **Full-Stack web applications**
 - 🏢 Worked as Java Developer Intern at **Wipro** and **Aiprus Software**
 - 🎓 Master of Computer Applications — MCA Graduate 2026 | Bachelor of Computer Applications — BCA 2022 
-- 🚀 Built a complete **Tour & Travels booking platform** (Java, JSP, Servlets, MySQL)
+- 🚀 Built and deployed a production food-ordering platform, **MummyFoods** (React, Spring Boot, MySQL, AWS)
 - ⚡ Wipro Certified Java Full Stack Developer (Talent Next Program, Galgotias University)
 - 📍 Based in Gurugram, India
 
@@ -107,11 +110,39 @@
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🍽️ MummyFoods — Food Ordering Platform**
+A production-deployed full-stack food ordering app with a customer app and admin panel — JWT auth, email OTP, cart, checkout, orders, Razorpay payments. Deployed on AWS EC2 + RDS with Nginx.
+`React` `Spring Boot` `MySQL` `AWS` `JWT` `Razorpay`
+
+[🌐 Live Demo](http://18.206.33.245) · [💻 Source Code](https://github.com/AlokShukl/MummyFoods)
+
+</td>
+<td width="50%" valign="top">
+
+**💻 Personal Portfolio**
+My personal portfolio site — dark IDE-inspired aesthetic with 3D parallax background, animated project cards, achievements/certifications section and a contact form. Deployed on AWS EC2.
+`Spring Boot` `Hibernate` `Thymeleaf` `MySQL` `AWS`
+
+[🌐 Live Demo](http://ec2-54-166-55-127.compute-1.amazonaws.com:8086/)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 **🧳 Tour & Travels — Online Booking Platform**
 A web-based travel booking system where users register, browse destinations & book tickets online. Includes admin-approved ticket booking/editing and complete booking management stored in MySQL.
 `Java` `J2EE` `Servlet` `JSP` `Maven` `MySQL` `HTML` `CSS` `JavaScript`
+
+</td>
+</tr>
+</table>
 
 ---
 
