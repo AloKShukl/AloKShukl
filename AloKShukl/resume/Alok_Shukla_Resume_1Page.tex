@@ -1,0 +1,119 @@
+%-------------------------
+% ONE-PAGE ATS-Friendly Resume - Alok Shukla
+% Compiler: pdfLaTeX (Overleaf default)
+%-------------------------
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[top=0.45in,bottom=0.45in,left=0.6in,right=0.6in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+% --- ATS: clean text extraction ---
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedright
+
+% --- Blue GitHub link (clickable) ---
+\newcommand{\ghlink}[1]{\href{#1}{\textcolor{blue}{GitHub}}}
+
+% --- Section headings: plain text + rule ---
+\titleformat{\section}{\large\bfseries\scshape}{}{0em}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+% --- Bullets ---
+\setlist[itemize]{leftmargin=0.17in, itemsep=0pt, parsep=0pt, topsep=1pt, label=\textbullet}
+
+% --- Entry row: bold title + date, italic org + location ---
+\newcommand{\entry}[4]{%
+  \textbf{#1} \hfill #2 \\
+  \textit{#3} \hfill \textit{#4}%
+}
+
+\begin{document}
+
+%----------- HEADER -----------
+\begin{center}
+  {\LARGE \textbf{Alok Shukla}} \\[3pt]
+  Gurugram, India \textbar{} 9582148293 \textbar{}
+  \href{mailto:aloksh00143@gmail.com}{aloksh00143@gmail.com} \textbar{}
+  \href{https://www.linkedin.com/in/alok-shukla007}{linkedin.com/in/alok-shukla007} \textbar{}
+  \href{https://github.com/AloKShukl}{github.com/AloKShukl}
+\end{center}
+
+%----------- SUMMARY -----------
+\section{Summary}
+Java Developer with an M.C.A. (2026) and internship experience at Wipro and Aiprus Software. I build REST APIs and web applications using Spring Boot, Hibernate, and MySQL, and I have deployed projects on AWS. Looking for Java, Backend, or Full Stack Developer roles.
+
+%----------- SKILLS -----------
+\section{Technical Skills}
+\begin{itemize}[label={}, leftmargin=0in, itemsep=1pt]
+  \item \textbf{Languages:} Java, J2EE, JavaScript, SQL, HTML, CSS
+  \item \textbf{Backend \& Frameworks:} Spring Boot, Spring Security, JWT, Hibernate, JPA, Servlets, JSP, JDBC, RESTful APIs, Microservices, Thymeleaf, ReactJS
+  \item \textbf{Database \& Cloud:} MySQL, AWS (EC2, RDS), Nginx, Apache Tomcat
+  \item \textbf{Tools:} Git, GitHub, Maven, Postman, Swagger, IntelliJ IDEA, Eclipse, VS Code
+  \item \textbf{Core CS:} OOP, Data Structures \& Algorithms, System Design, MVC, Operating Systems, Computer Networks
+\end{itemize}
+
+%----------- EXPERIENCE -----------
+\section{Work Experience}
+
+\entry{Java Developer Intern}{Jul 2025 -- Oct 2025}{Wipro}{Greater Noida, India}
+\begin{itemize}
+  \item Built a full-stack web application using Java, J2EE, Spring Boot, Hibernate, and MySQL, following MVC architecture and OOP principles.
+  \item Wrote REST APIs and CRUD operations, designed the database tables, and built responsive pages with HTML, CSS, and JavaScript.
+  \item Debugged and fixed application issues and worked with the team on code quality and delivery.
+\end{itemize}
+
+\vspace{2pt}
+\entry{Java Developer Intern}{Mar 2024 -- May 2024}{Aiprus Software Pvt. Ltd.}{Gurugram, India}
+\begin{itemize}
+  \item Worked on the GRID OMS project using Java, Spring Boot, Hibernate, MySQL, and ReactJS, and checked daily MIS reports for data accuracy.
+  \item Used Swagger to document and test REST APIs so that different modules integrated smoothly.
+\end{itemize}
+
+%----------- PROJECTS -----------
+\section{Projects}
+
+\textbf{MummyFoods -- Full-Stack Food Ordering Platform} \hfill
+\ghlink{https://github.com/AloKShukl/MummyFoods} \\
+\textit{Java 17, Spring Boot, Spring Security, JWT, React, Vite, MySQL, JPA/Hibernate, AWS EC2/RDS, Nginx}
+\begin{itemize}
+  \item Built a food ordering platform with a customer app and an admin panel, using React (Vite) for the frontend and Spring Boot (Java 17) for the backend.
+  \item Added secure login with Spring Security and JWT, email OTP verification using SMTP, and Razorpay payment gateway integration.
+  \item Deployed on AWS EC2 with MySQL on RDS, using Nginx as a reverse proxy and systemd to keep the application running.
+\end{itemize}
+
+\vspace{2pt}
+\textbf{Tours \& Travels -- Online Booking and Admin Portal} \hfill
+\ghlink{https://github.com/AloKShukl/TourAndTravelAlok} \\
+\textit{Java, JSP, Servlets, JDBC, MySQL, Maven, Apache Tomcat 9, JavaMail API, HTML, CSS, JavaScript}
+\begin{itemize}
+  \item Built a tour booking web application using JSP, Servlets, JDBC, and MySQL on Apache Tomcat 9, with servlet controllers and DAO classes for database access.
+  \item Added user registration, login, and forgot-password flow with email OTP verification using the JavaMail API (Gmail SMTP).
+  \item Developed tour booking, profile management with picture upload, and an admin panel to view bookings and search, update, or delete users.
+\end{itemize}
+
+%----------- EDUCATION -----------
+\section{Education}
+
+\entry{Master of Computer Applications (M.C.A)}{Aug 2024 -- Jun 2026}{Galgotias University}{Greater Noida, India}
+
+\vspace{2pt}
+\entry{Bachelor of Computer Applications (B.C.A)}{Aug 2019 -- Jun 2022}{DPG Institute of Technology \& Management (MDU)}{Gurugram, India}
+
+%----------- CERTIFICATIONS -----------
+\section{Certifications}
+\begin{itemize}
+  \item Wipro Certified Java Full Stack Developer -- Talent Next Program (Galgotias University with Wipro)
+  \item Java Full-Stack Development Training -- Ducat Institute, Gurugram
+\end{itemize}
+
+\end{document}
